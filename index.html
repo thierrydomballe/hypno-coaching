@@ -143,6 +143,8 @@ section{padding:68px 64px;}
 .rgpd-block{background:var(--beige);border-radius:12px;padding:16px 22px;border-left:3px solid var(--vert);}
 .rgpd-title{font-size:14px;font-weight:500;color:var(--vert-fonce);margin-bottom:5px;}
 .rgpd-text{font-size:14px;font-weight:300;line-height:1.7;color:var(--gris);}
+.temoignages{background:var(--beige);}
+.temoignages-wrap{max-width:900px;margin:0 auto;}
 .faq{background:var(--beige);}
 .faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;}
 .faq-category-title{font-family:"Cormorant Garamond",serif;font-size:19px;font-weight:600;color:var(--vert-fonce);margin-bottom:16px;padding-bottom:9px;border-bottom:2px solid var(--or);}
@@ -236,7 +238,15 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
 }
 @media(max-width:480px){.hero-h1{font-size:28px;}}
 </style>
-</head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KZE3GL4B47"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-KZE3GL4B47');
+</script></head>
 <body>
 
 <div id="mentions-overlay">
@@ -259,12 +269,12 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
     <p class="mentions-p">Ce site utilise Google Analytics pour mesurer l'audience de manière anonyme. Aucun cookie publicitaire n'est déposé.</p>
     <h3 class="mentions-h3">Responsabilité</h3>
     <p class="mentions-p">L'accompagnement proposé ne se substitue pas à un suivi médical ou psychologique. En cas de pathologie clinique, consultez un professionnel de santé.</p>
-    <p class="mentions-date">Dernière mise à jour : juin 2026</p>
+    <p class="mentions-date">Dernière mise à jour : juillet 2026</p>
   </div>
 </div>
 
 <nav>
-  <a href="index.html" class="nav-logo">
+  <a class='nav-logo' href='/'>
     <div class="nav-icon"><svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34L5.71 22l1-2.3A4.49 4.49 0 008 20C19 20 22 3 22 3c-1 2-8 2-8 2s-3.5 7-7 8c-.5.1-1 .1-1.5 0A13.84 13.84 0 0117 8z"/></svg></div>
     <span class="nav-name">Thierry Domballe — Hypnose &amp; Coaching</span>
   </a>
@@ -272,12 +282,13 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
     <li><a href="#approche">Situations</a></li>
     <li><a href="#methode">Méthode</a></li>
     <li><a href="#parcours">Parcours</a></li>
+    <li><a href="#temoignages">Témoignages</a></li>
     <li><a href="#faq">FAQ</a></li>
   </ul>
   <div class="nav-right">
     <div class="lang-switch">
-      <a href="index.html" class="lang-btn active">FR</a>
-      <a href="index-en.html" class="lang-btn ">EN</a>
+      <a class='lang-btn active' href='/'>FR</a>
+      <a class='lang-btn ' href='/index-en'>EN</a>
     </div>
     <a href="#contact" class="nav-cta">RDV de découverte</a>
   </div>
@@ -288,12 +299,13 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
 
 <div class="mobile-menu" id="mobileMenu">
   <div class="mobile-lang">
-    <a href="index.html" class="active">FR</a>
-    <a href="index-en.html" class="">EN</a>
+    <a class='active' href='/'>FR</a>
+    <a class href='/index-en'>EN</a>
   </div>
   <a href="#approche" onclick="closeMobileMenu()">Situations</a>
   <a href="#methode" onclick="closeMobileMenu()">Méthode</a>
   <a href="#parcours" onclick="closeMobileMenu()">Parcours</a>
+  <a href="#temoignages" onclick="closeMobileMenu()">Témoignages</a>
   <a href="#faq" onclick="closeMobileMenu()">FAQ</a>
   <a href="#contact" onclick="closeMobileMenu()">RDV de découverte</a>
 </div>
@@ -327,7 +339,7 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
   <h2 class="section-title">Des leviers pour chaque <em>frein</em></h2>
   <p class="section-lead">Une approche personnalisée et adaptée à chaque situation, pour identifier et lever vos freins, avec des résultats qui s'ancrent dans la durée.</p>
   <div class="axes-grid">
-    <div class="axe"><div class="axe-num">01</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="axe-title">Confiance &amp; Estime de soi</h3><p class="axe-desc">Vous doutez de vos capacités malgré vos résultats. Ou vous allez bien — mais vous sentez que vous pourriez faire davantage. Ce n'est pas un manque de compétence. C'est un programme inconscient — et il se modifie.</p><div class="axe-tags"><span class="axe-tag">Syndrome de l'imposteur</span><span class="axe-tag">Prise de parole</span><span class="axe-tag">Entretien</span><span class="axe-tag">Affirmation de soi</span></div><p class="axe-transition">Vous n'avez pas à savoir d'où ça vient pour commencer.</p></div>
+    <div class="axe"><div class="axe-num">01</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="axe-title">Confiance &amp; Estime de soi</h3><p class="axe-desc">Vous doutez de vos capacités malgré vos résultats. Ou vous allez bien — mais vous sentez que vous pourriez faire davantage. Ce n'est pas un manque de compétence. C'est un programme inconscient — et il se modifie.</p><div class="axe-tags"><span class="axe-tag">Syndrome de l'imposteur</span><span class="axe-tag">Prise de parole en public</span><span class="axe-tag">Entretien embauche / annuel</span><span class="axe-tag">Affirmation de soi</span></div><p class="axe-transition">Vous n'avez pas à savoir d'où ça vient pour commencer.</p></div>
     <div class="axe"><div class="axe-num">02</div><div class="axe-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3 class="axe-title">Stress, Émotions &amp; Phobies</h3><p class="axe-desc">Le stress s'est installé sans qu'on le voie venir. Les émotions débordent au mauvais moment. Une peur prend plus de place qu'elle ne devrait. Ces réactions ont une logique — et cette logique se désamorce.</p><div class="axe-tags"><span class="axe-tag">Anxiété</span><span class="axe-tag">Stress</span><span class="axe-tag">Trac</span><span class="axe-tag">Phobies</span><span class="axe-tag">Hypersensibilité</span><span class="axe-tag">Mal de mer</span></div><p class="axe-transition">Pas besoin d'identifier l'origine vous-même. C'est le travail qu'on fait ensemble.</p></div>
     <div class="axe"><div class="axe-num">03</div><div class="axe-icon"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><h3 class="axe-title">Addictions &amp; Automatismes</h3><p class="axe-desc">Vous avez essayé d'arrêter. Plusieurs fois. La volonté ne suffit pas parce que ces comportements s'opèrent en dehors du conscient. L'hypnose agit précisément là où la décision rationnelle n'a pas accès.</p><div class="axe-tags"><span class="axe-tag">Arrêt du tabac</span><span class="axe-tag">Compulsions</span><span class="axe-tag">Procrastination</span></div><p class="axe-transition">Ce n'est pas une question de motivation. C'est une question d'accès.</p></div>
     <div class="axe"><div class="axe-num">04</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3 class="axe-title">Transitions &amp; Changement</h3><p class="axe-desc">Reconversion, retraite, expatriation, nouveau poste. Ces moments de bascule sont porteurs d'opportunités — et souvent sources de doutes profonds. Le coaching structure le chemin. L'hypnose lève ce qui freine le passage.</p><div class="axe-tags"><span class="axe-tag">Reconversion</span><span class="axe-tag">Nouveau poste</span><span class="axe-tag">Retraite</span><span class="axe-tag">Expatriation</span></div><p class="axe-transition">Vous savez que vous voulez changer. On travaille ce qui empêche de franchir le pas.</p></div>
@@ -424,19 +436,20 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
     <div class="engagement"><div class="engagement-icon"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div class="engagement-title">Objectifs définis ensemble</div><p class="engagement-desc">Dès le premier échange, on définit ensemble ce vers quoi vous travaillez. Vous savez où vous allez.</p></div>
     <div class="engagement"><div class="engagement-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg></div><div class="engagement-title">Orientation si nécessaire</div><p class="engagement-desc">Mon rôle est de vous accompagner là où je suis légitime. Sinon, je vous oriente vers les professionnels adaptés.</p></div>
   </div>
-  <!--
-  TÉMOIGNAGES — activables quand disponibles
-  <div class="temoignages-section">
-    <div class="temoignages-title">Témoignages</div>
-    <div class="temoignage-placeholder">
-      <p class="temoignage-text">TÉMOIGNAGE ICI — Prénom, contexte, résultat.</p>
-      <div class="temoignage-author">PRÉNOM — Contexte</div>
-    </div>
-  </div>
-  -->
   <div class="rgpd-block">
     <div class="rgpd-title">Vos données personnelles</div>
     <p class="rgpd-text">Les informations partagées lors de nos échanges ne sont transmises à aucun tiers. Conformément au RGPD, vous disposez d'un droit d'accès et de suppression de vos données sur simple demande.</p>
+  </div>
+</section>
+
+<section class="temoignages" id="temoignages">
+  <div class="section-eyebrow">Ils en parlent mieux que moi</div>
+  <h2 class="section-title">Témoignages</h2>
+  <p class="section-lead">Des retours directs de personnes accompagnées, déposés sur une plateforme tierce indépendante.</p>
+  <div class="temoignages-wrap">
+    <script type="text/javascript" src="https://testimonial.to/js/iframeResizer.min.js"></script>
+    <iframe id='testimonialto-9442ceda-8894-486e-b616-f99b8e706d76' src="https://embed-v2.testimonial.to/carousel/all/thierry-domballe-hypno-coach?id=9442ceda-8894-486e-b616-f99b8e706d76" frameborder="0" scrolling="no" width="100%" ></iframe>
+    <script type="text/javascript">iFrameResize({log: false, checkOrigin: false}, '#testimonialto-9442ceda-8894-486e-b616-f99b8e706d76');</script>
   </div>
 </section>
 
@@ -465,7 +478,7 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
   <div class="section-eyebrow">Première étape</div>
   <h2 class="section-title">Réserver votre <em>RDV de découverte</em></h2>
   <div class="contact-form">
-    <form name="contact" method="POST" action="/success.html" data-netlify="true" netlify-honeypot="bot-field">
+    <form action='/success' method='POST' name='contact'>
       <input type="hidden" name="form-name" value="contact">
       <p style="display:none;"><label>Ne pas remplir : <input name="bot-field"></label></p>
       <div class="form-row">
