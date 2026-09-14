@@ -47,7 +47,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(245,240,232,
 .hero-accroche{font-family:"Cormorant Garamond",serif;font-size:clamp(16px,1.4vw,20px);font-weight:400;font-style:italic;color:var(--vert);line-height:1.5;margin-bottom:14px;}
 .hero-promise{font-size:13.5px;font-weight:300;line-height:1.75;color:var(--gris);white-space:nowrap;margin-bottom:20px;padding-left:14px;border-left:2px solid var(--or);}
 .hero-tags{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:20px;max-width:360px;}
-.hero-tag{font-size:12px;font-weight:400;color:var(--vert);background:var(--vert-clair);border:1px solid var(--vert-bord);padding:5px 12px;border-radius:20px;text-align:center;}
+.hero-tag{font-size:12px;font-weight:400;color:var(--vert);background:var(--vert-clair);border:1px solid var(--vert-bord);padding:5px 12px;border-radius:20px;text-align:center;text-decoration:none;cursor:pointer;display:block;transition:background .3s,transform .2s;}
+.hero-tag:hover{background:var(--vert);color:white;transform:translateY(-1px);}
 .hero-actions{display:flex;gap:16px;align-items:center;flex-wrap:wrap;}
 .btn-primary{background:var(--vert);color:white;font-family:"Jost",sans-serif;font-size:14px;font-weight:500;padding:13px 26px;border-radius:28px;border:none;cursor:pointer;text-decoration:none;transition:all .3s;white-space:nowrap;display:inline-block;}
 .btn-primary:hover{background:var(--vert-fonce);transform:translateY(-1px);}
@@ -238,6 +239,78 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
 }
 @media(max-width:480px){.hero-h1{font-size:28px;}}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Ericksonian hypnosis the same as stage hypnosis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. They are two radically different practices. Stage hypnosis uses suggestion for entertainment. Ericksonian hypnosis is a rigorous therapeutic approach developed by psychiatrist Milton Erickson, used in medical and paramedical settings for several decades."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I remain conscious during a hypnosis session?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, fully. The hypnotic state is not a state of sleep or loss of consciousness. It is a state of focused concentration — you hear everything, you can speak, you can stop the session at any time. You remain in control at every moment."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does hypnosis work online?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The hypnotic state does not depend on the physical presence of the practitioner. Online sessions allow you to work from home, in an environment you know and feel safe in — which often enables a quicker state of relaxation than in a consulting room."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does hypnosis work for everyone?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The hypnotic state is a natural state we all experience daily — just before falling asleep, in a daydream, driving a familiar route. Ericksonian hypnosis adapts to each person's natural functioning, without forcing or imposing. The only real condition: wanting to move forward."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens in the first session?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The first exchange lasts 30 minutes, online, and is completely free. It is a listening moment — not a working session. At the end, I offer you a clear direction: whether and how we can work together. No commitment on your part."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between hypnosis and coaching?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Coaching works with the conscious mind — clarifying what you want, structuring action. Hypnosis works with the unconscious — accessing deep programmes that block that action despite your conscious will. Together, they allow you to act on both what you know and what you don't see."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How many sessions are needed, and how quickly are results visible?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a targeted block — stopping smoking, performance anxiety, a specific phobia — 2 to 4 sessions often suffice. For deeper work, 4 to 6 sessions is generally more appropriate. Some changes are perceptible from the first or second session. Others emerge gradually over the following weeks. The number of sessions is defined together during the first exchange."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Hypno-MDR?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A protocol for treating traumatic memories and emotional disorders through alternating tapping on the knees, followed by reintegration and reduction of emotional impact. Combined with hypnosis, it allows access to traumatic memories in a state of inner safety and lastingly transforms their emotional imprint."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -308,8 +381,8 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
     <p class="hero-accroche">Do you feel that your fears, doubts or beliefs are holding you back from living or acting the way you want&nbsp;?</p>
     <p class="hero-promise">A coaching and hypnosis programme to act with greater confidence, clarity and impact — online, in French or English.</p>
     <div class="hero-tags">
-      <span class="hero-tag">Self-confidence</span><span class="hero-tag">Stress &amp; Emotions</span>
-      <span class="hero-tag">Phobias &amp; Addictions</span><span class="hero-tag">Transitions &amp; Change</span>
+      <a class="hero-tag" href="#axe-01">Self-confidence</a><a class="hero-tag" href="#axe-02">Stress, emotions &amp; phobias</a>
+      <a class="hero-tag" href="#axe-03">Addictions &amp; behaviors</a><a class="hero-tag" href="#axe-04">Transitions &amp; Change</a>
     </div>
     <div class="hero-actions">
       <a href="#contact" class="btn-primary">Discovery session</a>
@@ -331,10 +404,10 @@ footer{padding:16px;flex-direction:column;text-align:center;gap:10px;}
   <h2 class="section-title">A lever for every <em>block</em></h2>
   <p class="section-lead">A personalised approach adapted to each situation, to identify and lift your blocks, with results that last.</p>
   <div class="axes-grid">
-    <div class="axe"><div class="axe-num">01</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="axe-title">Confidence &amp; Self-esteem</h3><p class="axe-desc">You doubt your abilities despite your results. Or you're doing fine — but feel you could do more. It's not a lack of skill. It's an unconscious programme — and it can be changed.</p><div class="axe-tags"><span class="axe-tag">Impostor syndrome</span><span class="axe-tag">Public speaking</span><span class="axe-tag">Job interviews / annual reviews</span><span class="axe-tag">Self-assertion</span></div><p class="axe-transition">You don't need to know where it comes from to start.</p></div>
-    <div class="axe"><div class="axe-num">02</div><div class="axe-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3 class="axe-title">Stress, Emotions &amp; Phobias</h3><p class="axe-desc">Stress crept in without warning. Emotions overflow at the wrong moment. A fear takes up more space than it should. These reactions have a logic — and that logic can be dismantled.</p><div class="axe-tags"><span class="axe-tag">Anxiety</span><span class="axe-tag">Stress</span><span class="axe-tag">Stage fright</span><span class="axe-tag">Phobias</span><span class="axe-tag">Hypersensitivity</span><span class="axe-tag">Motion sickness</span></div><p class="axe-transition">You don't need to identify the root cause yourself. That's what we do together.</p></div>
-    <div class="axe"><div class="axe-num">03</div><div class="axe-icon"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><h3 class="axe-title">Addictions &amp; Automatic behaviours</h3><p class="axe-desc">You've tried to stop. Several times. Willpower alone isn't enough because these behaviours operate outside conscious control. Hypnosis acts precisely where rational decisions can't reach.</p><div class="axe-tags"><span class="axe-tag">Stopping smoking</span><span class="axe-tag">Compulsions</span><span class="axe-tag">Procrastination</span></div><p class="axe-transition">It's not a question of motivation. It's a question of access.</p></div>
-    <div class="axe"><div class="axe-num">04</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3 class="axe-title">Transitions &amp; Change</h3><p class="axe-desc">Career change, retirement, relocation, new role. These pivotal moments bring opportunities — and often deep self-doubt. Coaching structures the path. Hypnosis removes what blocks the transition.</p><div class="axe-tags"><span class="axe-tag">Career change</span><span class="axe-tag">New role</span><span class="axe-tag">Retirement</span><span class="axe-tag">Relocation</span></div><p class="axe-transition">You know you want to change. We work on what prevents you from taking the step.</p></div>
+    <div class="axe" id="axe-01"><div class="axe-num">01</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div><h3 class="axe-title">Confidence &amp; Self-esteem</h3><p class="axe-desc">You doubt your abilities despite your results. Or you're doing fine — but feel you could do more. It's not a lack of skill. It's an unconscious programme — and it can be changed.</p><div class="axe-tags"><span class="axe-tag">Impostor syndrome</span><span class="axe-tag">Public speaking</span><span class="axe-tag">Job interviews / annual reviews</span><span class="axe-tag">Self-assertion</span></div><p class="axe-transition">You don't need to know where it comes from to start.</p></div>
+    <div class="axe" id="axe-02"><div class="axe-num">02</div><div class="axe-icon"><svg viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div><h3 class="axe-title">Stress, Emotions &amp; Phobias</h3><p class="axe-desc">Stress crept in without warning. Emotions overflow at the wrong moment. A fear takes up more space than it should. These reactions have a logic — and that logic can be dismantled.</p><div class="axe-tags"><span class="axe-tag">Anxiety</span><span class="axe-tag">Stress</span><span class="axe-tag">Stage fright</span><span class="axe-tag">Phobias</span><span class="axe-tag">Hypersensitivity</span><span class="axe-tag">Motion sickness</span></div><p class="axe-transition">You don't need to identify the root cause yourself. That's what we do together.</p></div>
+    <div class="axe" id="axe-03"><div class="axe-num">03</div><div class="axe-icon"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></div><h3 class="axe-title">Addictions &amp; Behaviors</h3><p class="axe-desc">You've tried to stop. Several times. Willpower alone isn't enough because these behaviours operate outside conscious control. Hypnosis acts precisely where rational decisions can't reach.</p><div class="axe-tags"><span class="axe-tag">Stopping smoking</span><span class="axe-tag">Compulsions</span><span class="axe-tag">Procrastination</span></div><p class="axe-transition">It's not a question of motivation. It's a question of access.</p></div>
+    <div class="axe" id="axe-04"><div class="axe-num">04</div><div class="axe-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3 class="axe-title">Transitions &amp; Change</h3><p class="axe-desc">Career change, retirement, relocation, new role. These pivotal moments bring opportunities — and often deep self-doubt. Coaching structures the path. Hypnosis removes what blocks the transition.</p><div class="axe-tags"><span class="axe-tag">Career change</span><span class="axe-tag">New role</span><span class="axe-tag">Retirement</span><span class="axe-tag">Relocation</span></div><p class="axe-transition">You know you want to change. We work on what prevents you from taking the step.</p></div>
   </div>
 </section>
 
