@@ -9,6 +9,67 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
 
 [[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/en"
   to = "/index-en.html"
-  status = 200
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/"
+  to = "/index-en.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/approche"
+  to = "/approche.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/approach"
+  to = "/approach.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/parcours"
+  to = "/parcours.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/background"
+  to = "/background.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/questions"
+  to = "/questions.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/questions-en"
+  to = "/questions-en.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact"
+  to = "/contact.html"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-en"
+  to = "/contact-en.html"
+  status = 301
+  force = true

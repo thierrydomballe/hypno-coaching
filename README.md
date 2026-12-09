@@ -1,13 +1,10 @@
-# Thierry Domballe — Site V12
+# Thierry Domballe — Site V13
 
-## Évolutions de la V12
-- Intégration du nouveau snippet Testimonial.to (`widget-embed.js` + `div.testimonial-to-embed` avec `data-resize="true"`) juste avant la section finale de contact sur `index.html` et `index-en.html`.
-- Conservation de la structure à 5 rubriques par langue et des évolutions de la V11 (alignement plein cadre de « Qui je suis », titre du hero sur 2 lignes, portrait sur `parcours.html` / `background.html`).
-
-## Contrôles effectués avant livraison
-- Vérification de l'intégrité de l'archive `thierry-domballe-site-reorganise-v12.zip` (26 fichiers) et de la présence exacte du snippet Testimonial.to dans `index.html` et `index-en.html`.
-- Vérification automatisée de l'absence de liens internes cassés sur les 12 pages HTML, d'un `<h1>` unique par page, des balises `canonical` et `hreflang`, du JSON-LD, des formulaires Netlify et de `sitemap.xml` (10 URL).
-
-## Contrôles NON effectués
-- Aucun rendu graphique dans un navigateur réel (ordinateur ou mobile) ni chargement réseau du script externe `widget-embed.js` n'ont été exécutés.
-- Aucun test réel de soumission de formulaire ni de déclenchement GA4 sur un site déployé sur Netlify n'a été réalisé.
+## Évolutions de la V13
+- **Hero & mobile :** intégration de la nouvelle photo hero (`hero.jpg` et `hero.webp`, 1920 × 1080 px) avec cadrage ajusté et maintien sur une seule ligne de `COACHING · HYPNOSE ERICKSONNIENNE · EFT` sur écran mobile.
+- **Contenus & différenciation :**
+  - Correction grammaticale et stylistique de la section « Qui je suis » (suppression de la répétition de « qui » et accord de « basé ») et formulation plus incarnée sur `index.html`, `index-en.html`, `parcours.html` et `background.html`.
+  - Enrichissement concret de l'apport du mentoring sur les situations professionnelles (`index.html`, `index-en.html`, `approche.html`, `approach.html`, `questions.html`, `questions-en.html`).
+  - Vérification de l'absence totale des termes à exclure (`Hypno-MDR`, `accompagnement bénévole`, `démarche personnelle et indépendante`), de promesses de résultats garantis ou en quelques séances, et de toute présentation médicale de l'hypnose.
+- **Mentions légales et RGPD :** finalisation complète (suppression des notes internes « À compléter avant publication » et du numéro de téléphone dans la modale), ajout des modalités RGPD, du prestataire de formulaire (Netlify Forms), de la durée de conservation (12 mois max) et de l'engagement de confidentialité encadré.
+- **Compatibilité Google Search Console :** harmonisation stricte d'une forme unique d'URL sur tout le site (liens internes, balises `canonical`, `hreflang`, `og:url` et `sitemap.xml` alignés), avec redirections permanentes `301` dans `netlify.toml` des variantes sans `.html` et `/index.html` vers leurs URL canoniques.
